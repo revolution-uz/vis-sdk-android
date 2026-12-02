@@ -2,6 +2,10 @@
 
 All notable changes to the Vis Android SDK. This project follows Semantic Versioning.
 
+## [1.0.6] — 2026-12-02
+
+- No changes on Android; version aligned with the iOS SDK 1.0.6.
+
 ## [1.0.5] — 2026-12-02
 
 - New verification flow: the document is scanned first and each photo is confirmed; the date of birth opens in a pop-up; updated liveness screen. No API changes.
