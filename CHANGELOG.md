@@ -2,6 +2,10 @@
 
 All notable changes to the Vis Android SDK. This project follows Semantic Versioning.
 
+## [1.0.7] — 2026-12-03
+
+- No changes on Android; version aligned with the iOS SDK 1.0.7.
+
 ## [1.0.6] — 2026-12-02
 
 - No changes on Android; version aligned with the iOS SDK 1.0.6.
